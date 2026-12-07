@@ -10,7 +10,7 @@ Read-only workplace analytics, insights, bookings and sensor data from Spaceti, 
 | Authorization server | `https://passport.spaceti.com` |
 | Scopes | `mcp:tools` |
 | Registry identifier | `ai.spaceti/intelligence` |
-| Server name / version | `spaceti-intelligence` / `1.3.0` |
+| Server name / version | `spaceti-intelligence` / `1.4.0` |
 
 **Setup instructions per client: [`clients.md`](clients.md).**
 **Machine-readable descriptor: [`server.json`](server.json).**
@@ -28,10 +28,10 @@ All seven are read-only and stateless. The assistant cannot change anything in S
 
 | Tool | What it does |
 |---|---|
-| `get_info` | Reference information. `type: "basic"` returns the interface documentation (measurements, units, aggregations, filters, time semantics, pagination). `type: "tenants"` lists the tenants your account can access. `type: "tenant"` with `tenant` returns that tenant's building catalog: buildings with `timeZone` and working hours, floors, space types, and the numeric IDs the other tools filter on. |
-| `get_spaces` | Finds spaces in one building by name query. Returns IDs to use as filters. |
+| `get_info` | Reference information. `type: "basic"` returns the interface documentation (measurements, units, aggregations, filters, time semantics, pagination). `type: "tenants"` lists the tenants your account can access. `type: "tenant"` with `tenant` returns that tenant's building catalog: buildings with `timeZone` and working hours, floors, space types, and the numeric IDs the other tools filter on. Where an organisation has set one, each building also carries its cost per area. |
+| `get_spaces` | Finds spaces in one building by name query. Returns IDs to use as filters and the mapped space area in m² and ft². |
 | `get_space_groups` | Finds space groups (departments) in one building by name query. Returns IDs to use as filters. |
-| `get_dataset` | Aggregated analytics (scalar or timeseries): occupancy, utilization, people counts, environmental metrics, booking and insight counts. Metrics are strings, `"metric"` or `"metric:aggregation"`, e.g. `["temp:avg,max", "co2", "booking_counts:value_count"]`. |
+| `get_dataset` | Aggregated analytics (scalar or timeseries): occupancy, utilization, people counts, people count while a space is in use, dwell time (minutes per hour occupied), environmental metrics, booking and insight counts. Metrics are strings, `"metric"` or `"metric:aggregation"`, e.g. `["temp:avg,max", "co2", "booking_counts:value_count"]`. Optional `occupied_time_only` averages dwell time over occupied hours only. |
 | `get_insights` | Paginated raw insight events: unused ("ghost") bookings, occupied-but-unreserved spaces, stale air. Identified by space and time. |
 | `get_bookings` | Paginated raw booking records: booked space, start and end time, approval and check-in status, and, unless the organisation has opted out, the booker's or meeting organiser's name and email, the meeting title and online-meeting details. |
 | `get_sensor_events` | Paginated raw sensor readings with UTC timestamps and measurement, device and location filters. |
@@ -41,11 +41,13 @@ All seven are read-only and stateless. The assistant cannot change anything in S
 Always scoped to the buildings and tenants your Spaceti user is entitled to see:
 
 - Occupancy and utilization, hourly or daily, per space or per department
-- Average and peak people counts
+- Average and peak people counts, and the people count while a space is in use
+- Dwell time: minutes per hour a space is occupied, regardless of head count
 - Environmental measurements: temperature, humidity, CO₂, noise; and the underlying raw sensor readings
 - Booking statistics (counts, utilization) and individual booking records
 - Insight events: ghost bookings, unreserved occupancy, stale air
 - AV equipment utilization
+- Mapped space area (m² and ft²) and, where set, building cost per area
 
 **About personal data.** Analytics, insight events and sensor readings are space-level and time-based. Booking records identify the person who made the booking or organised the meeting (name and email address, which may belong to a calendar organiser who is not a Spaceti user), the meeting title and whether it was an online meeting, unless your organisation has opted out of identified booking analytics; opted-out organisations see an internal identifier only. The integration exposes exactly what the same user can see in the Spaceti Dashboard, nothing more, and does not create or modify bookings. Details: [Privacy Policy, "AI Assistant Integrations"](https://spaceti.com/mobile/privacy-policy).
 

@@ -22,7 +22,7 @@ Once connected, you can ask your AI assistant natural-language questions about y
 - "Is CO₂ in the open space within healthy limits this week?"
 - "How many room bookings did we have in June, and how many were no-shows?"
 
-It can read occupancy and utilization (hourly or daily, per space or department), people counts, environmental measurements (temperature, humidity, CO₂, noise), booking statistics and individual booking records, detected insight events (unused bookings, unreserved occupancy, stale air) and raw sensor readings. Everything is scoped to the buildings and tenants your Spaceti user is entitled to see.
+It can read occupancy and utilization (hourly or daily, per space or department), people counts, people count while a space is in use, dwell time, environmental measurements (temperature, humidity, CO₂, noise), booking statistics and individual booking records, detected insight events (unused bookings, unreserved occupancy, stale air) and raw sensor readings. Everything is scoped to the buildings and tenants your Spaceti user is entitled to see.
 
 ## Getting started
 

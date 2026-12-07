@@ -6,6 +6,31 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ser
 
 ## [Unreleased]
 
+## [1.4.0] — 2026-12-01
+
+### Added
+
+- `get_dataset` metrics `people_count_occupied_avg` (people count while a space is in use) and `occupied_minutes` (dwell time: minutes per hour a space is occupied, regardless of head count), plus the optional `occupied_time_only` flag that averages over occupied hours only.
+- `get_spaces` returns the mapped space area (`effective_area_m2`, `effective_area_ft2`).
+- `get_info` with `type: "tenant"` includes the building cost per area (`costPerArea`) where an organisation has set one.
+
+### Changed
+
+- Building, floor and space-type IDs that are not in the tenant now return a tool error naming the ID, instead of an empty result.
+
+## [1.3.2] — 2026-11-03
+
+### Changed
+
+- Tool metadata for directory review: every tool carries `annotations.title`, `readOnlyHint: true`, `destructiveHint: false` and `openWorldHint: false`; every parameter declares its JSON-schema type; tool descriptions describe the tool only, with usage guidance moved into `get_info` with `type: "basic"`.
+- Serves `/.well-known/openai-apps-challenge` for OpenAI domain verification.
+
+## [1.3.1] — 2026-10-23
+
+### Fixed
+
+- Dependency updates for security advisories. No tool changes.
+
 ## [1.3.0] — 2026-10-20
 
 ### Added
