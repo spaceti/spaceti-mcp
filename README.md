@@ -30,6 +30,12 @@ See [`intelligence/README.md`](intelligence/README.md) for requirements, and [`i
 
 If your AI agent configures MCP clients on your behalf, point it at [`llms-install.md`](llms-install.md).
 
+## Directories
+
+[![Spaceti Intelligence MCP connector](https://glama.ai/mcp/connectors/ai.spaceti/intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.spaceti/intelligence)
+
+Spaceti Intelligence is published in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `ai.spaceti/intelligence` and listed on [Glama](https://glama.ai/mcp/connectors/ai.spaceti/intelligence). On Glama you can read the tool list and try the connector before adding it to your own client.
+
 ## Security and privacy
 
 - **Read-only.** Every tool is annotated `readOnlyHint: true`. The assistant cannot create, modify or delete anything in Spaceti, including bookings.
