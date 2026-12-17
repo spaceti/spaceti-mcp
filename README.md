@@ -26,7 +26,7 @@ It can read occupancy and utilization (hourly or daily, per space or department)
 
 ## Getting started
 
-See [`intelligence/README.md`](intelligence/README.md) for requirements, and [`intelligence/clients.md`](intelligence/clients.md) for copy-paste configuration for Claude, ChatGPT, Cursor, VS Code, Claude Code and other MCP clients.
+See [`intelligence/README.md`](intelligence/README.md) for requirements, and [`intelligence/clients.md`](intelligence/clients.md) for copy-paste configuration for Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, Claude Code and other MCP clients.
 
 If your AI agent configures MCP clients on your behalf, point it at [`llms-install.md`](llms-install.md).
 

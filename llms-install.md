@@ -24,7 +24,7 @@ A **remote** MCP server, hosted by Spaceti. There is nothing to download, clone,
 
 Add this server to whichever config file the client uses.
 
-Most clients (Cursor, Claude Desktop `mcpServers` style):
+Most clients (Grok Build, formerly Cursor; Claude Desktop `mcpServers` style):
 
 ```json
 {
