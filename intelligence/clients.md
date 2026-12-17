@@ -46,7 +46,9 @@ Requires a plan where connectors are available, and developer mode enabled.
 
 ---
 
-## Cursor
+## Grok Build (formerly Cursor)
+
+Cursor was renamed to Grok Build in November 2026. The install link and the configuration file keep their `cursor` names.
 
 One-click install:
 
