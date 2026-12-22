@@ -14,7 +14,11 @@ Requires a Spaceti workspace with an **Intelligence Pro** license and an account
 
 ## Claude (claude.ai, Claude Desktop)
 
-1. **Settings → Connectors → Add custom connector**
+Easiest: open [Spaceti Intelligence in the Claude directory](https://claude.ai/directory/spaceti), connect it and sign in.
+
+Or add it by hand:
+
+1. **Customize → Connectors** (or <https://claude.ai/customize/connectors>) → **+ Add** → **Add custom connector**
 2. Name: `Spaceti Intelligence`
 3. Remote MCP server URL: `https://intelligence.spaceti.ai/mcp`
 4. **Add**, then **Connect** and sign in with your Spaceti account.
@@ -35,14 +39,15 @@ Then run `/mcp` inside Claude Code and authenticate. Add `--scope user` to make 
 
 ## ChatGPT
 
-Requires a plan where connectors are available, and developer mode enabled.
+Easiest: open [Spaceti Intelligence in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b16924eea64819199250cf381087cda), click **Connect** and sign in. On Business, Enterprise and Edu workspaces an admin may need to enable it first.
 
-1. **Settings → Connectors → Advanced → Developer mode** (enable)
-2. **Settings → Connectors → Create**
-3. Name: `Spaceti Intelligence`
-4. MCP server URL: `https://intelligence.spaceti.ai/mcp`
-5. Authentication: **OAuth**
-6. Create, then connect and sign in.
+Or add it by hand as a custom MCP server (web only; developer mode is no longer needed). Custom MCP servers are available on Business, Enterprise and Edu, and on Pro for read-only servers like this one.
+
+1. **Customize → Plugins** (or <https://chatgpt.com/plugins>) → **Add (+)** → **Add custom MCP server**
+2. Name: `Spaceti Intelligence`
+3. Server URL: `https://intelligence.spaceti.ai/mcp`
+4. Authentication: **OAuth**
+5. Accept the risk warning, choose **Create as a plugin**, then install it and sign in.
 
 ---
 
@@ -69,6 +74,8 @@ Or add it by hand to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (per pr
 ```
 
 Then open **Settings → MCP** and sign in.
+
+Spaceti Intelligence is also listed in the [Grok Build Directory](https://grok-build.directory/plugins/spaceti-intelligence).
 
 ---
 

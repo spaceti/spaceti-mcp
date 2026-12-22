@@ -34,6 +34,8 @@ If your AI agent configures MCP clients on your behalf, point it at [`llms-insta
 
 [![Spaceti Intelligence MCP connector](https://glama.ai/mcp/connectors/ai.spaceti/intelligence/badges/score.svg)](https://glama.ai/mcp/connectors/ai.spaceti/intelligence)
 
+Add it from the [Claude directory](https://claude.ai/directory/spaceti), the [ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b16924eea64819199250cf381087cda), [Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/WA200013857) for Microsoft 365 Copilot, or the [Grok Build Directory](https://grok-build.directory/plugins/spaceti-intelligence).
+
 Spaceti Intelligence is published in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `ai.spaceti/intelligence` and listed on [Glama](https://glama.ai/mcp/connectors/ai.spaceti/intelligence). On Glama you can read the tool list and try the connector before adding it to your own client.
 
 ## Security and privacy
