@@ -5,6 +5,10 @@
   "description": "Spaceti workplace analytics: occupancy, environment, bookings, sensors. Read-only, OAuth 2.1 login.",
   "version": "1.4.0",
   "websiteUrl": "https://www.spaceti.com",
+  "repository": {
+    "url": "https://github.com/spaceti/spaceti-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
