@@ -10,7 +10,7 @@ Read-only workplace analytics, insights, bookings and sensor data from Spaceti, 
 | Authorization server | `https://passport.spaceti.com` |
 | Scopes | `mcp:tools` |
 | Registry identifier | `ai.spaceti/intelligence` |
-| Server name / version | `spaceti-intelligence` / `1.4.0` |
+| Server name / version | `spaceti-intelligence` / `1.5.0` |
 
 **Setup instructions per client: [`clients.md`](clients.md).**
 **Machine-readable descriptor: [`server.json`](server.json).**

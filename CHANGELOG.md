@@ -6,6 +6,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ser
 
 ## [Unreleased]
 
+## [1.5.0] — 2026-12-18
+
+### Added
+
+- `get_dataset` metric `passive_occupied_percentage` (passive occupancy): the share of each hour a space showed signs of life, such as a laptop, bag or coat left behind while nobody was present. Only spaces with VergeSense sensors have it; elsewhere the value is empty, meaning not available. Listed with the other metrics by `get_info` with `type: "basic"`.
+
+### Changed
+
+- The official MCP Registry entry (`server.json`) now carries the `repository` field (`https://github.com/spaceti/spaceti-mcp`).
+
 ## [1.4.0] — 2026-12-01
 
 ### Added
